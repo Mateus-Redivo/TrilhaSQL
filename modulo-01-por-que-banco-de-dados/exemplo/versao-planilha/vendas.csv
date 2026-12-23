@@ -1,0 +1,12 @@
+data;cliente;email;cidade;produto;preco;quantidade;total
+05/03/2026;Ana Souza;ana.souza@email.com;Maringá;Teclado mecânico;250,00;1;250,00
+05/03/2026;Bruno Lima;bruno.lima@email.com;Londrina;Mouse sem fio;89,90;2;179,80
+12/03/2026;Ana Souza;ana.souza@email.com;Maringa;Mouse sem fio;89,90;1;89,90
+18/03/2026;Carla Mendes;carla@email.com;São Paulo;Monitor 24 polegadas;899,00;1;899,00
+02/04/2026;Bruno Lima;bruno.lima@email.com;Londrina;SSD 1 TB;459,90;1;459,90
+09/04/2026;Ana Souza;ana.s@email.com;maringá;Headset gamer;329,00;1;329,00
+15/04/2026;Diego Rocha;diego.rocha@email.com;Curitiba;Mouse sem fio;89,00;3;267,00
+31/02/2026;Carla Mendes;carla@email.com;São Paulo;Pendrive 64 GB;49,90;2;99,80
+22/04/2026;Bruno Lima;bruno.lima@email.com;Londrina;Teclado mecânico;cento e vinte;1;120,00
+28/04/2026;Diego Rocha;diego.rocha@email.com;Curitiba;Headset gamer;329,00;-2;-658,00
+03/05/2026;Elisa Martins;elisa.m@email.com;Campinas;SSD 1 TB;459,90;2;459,90

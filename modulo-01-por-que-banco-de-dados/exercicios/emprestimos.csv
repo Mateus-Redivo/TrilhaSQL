@@ -1,0 +1,11 @@
+data_emprestimo;aluno;turma;livro;autor;devolvido_em
+03/08/2026;Lucas Pereira;2A;Dom Casmurro;Machado de Assis;10/08/2026
+04/08/2026;Mariana Costa;2B;O Cortiço;Aluísio Azevedo;
+05/08/2026;Lucas Pereira;2A;Memórias Póstumas de Brás Cubas;Machado de Assis;
+06/08/2026;Mariana Costa;2 B;Capitães da Areia;Jorge Amado;12/08/2026
+10/08/2026;Rafael Nunes;3A;Dom Casmurro;Machado de Assis;35/08/2026
+11/08/2026;Lucas Pereira;3A;Vidas Secas;Graciliano Ramos;
+12/08/2026;Júlia Alves;1C;O Cortiço;Aluisio Azevedo;20/08/2026
+13/08/2026;Rafael Nunes;3A;A Hora da Estrela;Clarice Lispector;09/08/2026
+14/08/2026;;2B;Vidas Secas;Graciliano Ramos;
+15/08/2026;Júlia Alves;1C;Dom Casmuro;Machado de Assis;
