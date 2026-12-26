@@ -21,6 +21,7 @@ O mesmo modelo em pé de galinha:
 
 ```mermaid
 erDiagram
+    direction LR
     TURMA ||--|{ ALUNO : "tem / está em"
     ALUNO ||--o{ TELEFONE_ALUNO : "tem / pertence a"
     PROFESSOR ||--o{ DISCIPLINA : "dá / é dada por"

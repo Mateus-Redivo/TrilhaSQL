@@ -23,7 +23,7 @@ Ao final deste módulo você será capaz de:
 A nota fiscal traz os itens escritos nela, com o preço do dia: ninguém quer que a nota de ontem mude com a tabela de hoje. O cadastro do cliente fica num arquivo só, e a nota aponta para ele. Embutir é a nota; referenciar é o cadastro.
 
 ```mermaid
-flowchart TD
+flowchart LR
     A{"Os dados são lidos<br>sempre juntos?"} -->|não| R[Referenciar]
     A -->|sim| B{"A lista pode crescer<br>sem limite?"}
     B -->|sim| R

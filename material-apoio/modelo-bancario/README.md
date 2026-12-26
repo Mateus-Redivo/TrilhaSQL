@@ -200,6 +200,7 @@ As entidades fracas poderiam usar o identificador completo como chave primária 
 
 ```mermaid
 erDiagram
+    direction LR
     DEPARTAMENTO ||--|{ COLABORADOR : "contém / pertence a"
     COLABORADOR ||--o| DEPARTAMENTO : "gerencia / é gerenciado por"
     COLABORADOR ||--o{ CLIENTE : "atende / é atendido por"

@@ -71,6 +71,7 @@ As linhas abaixo mostram como o conceitual virou tabelas.
 
 ```mermaid
 erDiagram
+    direction LR
     cliente ||--o{ pedido : "faz / é feito por"
     restaurante ||--o{ pedido : "recebe / é feito a"
     restaurante ||--o{ prato : "oferece / pertence a"

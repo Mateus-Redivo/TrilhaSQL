@@ -1,8 +1,19 @@
 # Banco de Dados: SQL e NoSQL
 
-Bem-vindo! Este repositório é uma trilha de **banco de dados**, do zero até um sistema modelado e implementado em dois tipos de banco. Ele foi organizado como uma **sequência de módulos**: cada módulo é uma aula autocontida, com teoria, scripts prontos para rodar, exercícios e um checklist para você saber se está pronto para avançar.
+Bem-vindo! Este repositório é uma trilha de **banco de dados**, do zero até um sistema modelado e implementado em dois tipos de banco. Ele foi organizado como uma **sequência de módulos**: cada módulo é uma aula autocontida, com teoria, exemplos, exercícios e um checklist para você saber se está pronto para avançar.
 
 A trilha tem duas partes. A **Parte 1** é o banco relacional: modelar os dados, criar as tabelas e conversar com o banco em SQL, usando o MySQL. A **Parte 2** é o banco não relacional: guardar documentos no MongoDB, comparando o tempo todo com o que você já sabe da Parte 1. No fim, você decide quando usar cada um.
+
+## Público-alvo
+
+Estudantes de tecnologia que nunca trabalharam com banco de dados, e quem já usa um banco "no automático" e quer entender por que as tabelas são organizadas do jeito que são.
+
+## Requisitos
+
+- **MySQL Server 8.4 LTS** e **MySQL Workbench**, para a Parte 1. O passo a passo está no [GUIA-DO-ALUNO.md](GUIA-DO-ALUNO.md).
+- **MongoDB** e **mongosh**, só para a Parte 2. A instalação está no módulo 18.
+
+**Conhecimento prévio:** não é preciso saber programar. A trilha inteira usa só SQL e o shell do MongoDB.
 
 ## Como estudar com este repositório
 
@@ -10,11 +21,11 @@ A trilha tem duas partes. A **Parte 1** é o banco relacional: modelar os dados,
 2. Em cada módulo, **leia o README primeiro** (a teoria), depois **rode o `banco.sql`** do `exemplo/`, **rode as consultas** do `consultas.sql` uma de cada vez e só então **faça os exercícios** de `exercicios/`.
 3. Use o **checklist de auto-avaliação** no fim de cada módulo. Se algum item falhar, revise antes de seguir.
 4. Só consulte a pasta [gabaritos/](gabaritos/) **depois de tentar de verdade**. Errar tentando ensina mais do que ler a resposta.
-5. Nunca instalou um banco de dados? Comece pelo [GUIA-DO-ALUNO.md](GUIA-DO-ALUNO.md).
+5. Nunca instalou um banco de dados? Comece pelo [Guia do aluno](GUIA-DO-ALUNO.md).
 
 ## A trilha de aprendizagem
 
-O fluxograma mostra a trilha inteira, agrupada por fase. Cada seta quer dizer "esta fase assume que você concluiu a anterior".
+O fluxograma mostra a trilha inteira, agrupada por fase. Cada seta quer dizer "o que vem depois assume que você concluiu o anterior".
 
 ```mermaid
 flowchart TD
@@ -79,6 +90,10 @@ flowchart TD
 | [23](modulo-23-estudo-de-caso/) | Estudo de caso | O mesmo sistema nos dois bancos, comentado |
 | [24](modulo-24-projeto-integrador/) | Projeto integrador | Você modela e implementa o seu próprio banco, do zero |
 
+## Revisões
+
+Cada fase tem uma [revisão](revisoes/README.md) com três exercícios que misturam o que foi ensinado nela. Não são pré-requisito de nenhum módulo.
+
 ## Estrutura de cada módulo
 
 ```text
@@ -100,20 +115,8 @@ Na Parte 2, os scripts do MongoDB têm extensão `.js` e rodam no `mongosh`.
 - [material-apoio/como-modelar.md](material-apoio/como-modelar.md): como montar um modelo de dados, passo a passo, com os diagramas.
 - [material-apoio/tipos-e-restricoes.md](material-apoio/tipos-e-restricoes.md): cada tipo de dado e cada restrição, explicados com exemplo.
 - [material-apoio/modelo-bancario/](material-apoio/modelo-bancario/): um modelo maior, nos três níveis, para consulta.
-- [revisoes/](revisoes/): exercícios que misturam os assuntos, um conjunto para o fim de cada bloco (modelagem, SQL e NoSQL).
 - [material-apoio/rubrica-avaliacao.md](material-apoio/rubrica-avaliacao.md): como os exercícios são avaliados.
 - [gabaritos/](gabaritos/): resoluções comentadas dos exercícios (use com responsabilidade).
-
-## Requisitos
-
-- **MySQL Server 8.4 LTS** e **MySQL Workbench**, para a Parte 1. O passo a passo está no [GUIA-DO-ALUNO.md](GUIA-DO-ALUNO.md).
-- **MongoDB** e **mongosh**, só para a Parte 2. A instalação está no módulo 18.
-
-Não é preciso saber programar. A trilha inteira usa só SQL e o shell do MongoDB.
-
-## Público-alvo
-
-Estudantes de tecnologia que nunca trabalharam com banco de dados, e quem já usa um banco "no automático" e quer entender por que as tabelas são organizadas do jeito que são.
 
 ## Licença
 

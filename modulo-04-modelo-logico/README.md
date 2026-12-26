@@ -142,6 +142,7 @@ O diagrama mostra a loja inteira nessa notação.
 
 ```mermaid
 erDiagram
+    direction LR
     CATEGORIA ||--o{ PRODUTO : "classifica / é classificado em"
     CLIENTE ||--o{ PEDIDO : "faz / é feito por"
     PEDIDO ||--|{ ITEM_PEDIDO : "tem / está em"

@@ -4,6 +4,7 @@ O diagrama mostra as sete tabelas.
 
 ```mermaid
 erDiagram
+    direction LR
     hospede ||--o{ telefone_hospede : "tem / pertence a"
     hospede ||--o{ reserva : "faz / é feita por"
     quarto ||--o{ reserva : "é ocupado em / ocupa"

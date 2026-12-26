@@ -12,15 +12,19 @@ O fluxograma mostra a ordem. A seta de volta é normal: um passo costuma revelar
 
 ```mermaid
 flowchart TD
-    A["1. Ler o texto e marcar substantivos e verbos"] --> B["2. Escolher as entidades"]
-    B --> C["3. Dar atributos e identificador a cada uma"]
-    C --> D["4. Ligar com relacionamentos"]
-    D --> E["5. Definir cardinalidades, nos dois sentidos"]
-    E --> F["6. Procurar entidades fracas e associativas"]
-    F --> G["7. Conferir com o texto"]
-    G -->|"algo não coube"| B
-    G -->|"tudo coube"| H["8. Modelo lógico: tabelas e chaves"]
-    H --> I["9. Modelo físico: tipos e restrições em SQL"]
+    subgraph L1 ["Entender o texto"]
+        direction LR
+        A["1. Marcar substantivos e verbos"] --> B["2. Escolher as entidades"] --> C["3. Dar atributos e identificador"]
+    end
+    subgraph L2 ["Ligar e conferir"]
+        direction LR
+        D["4. Ligar com relacionamentos"] --> E["5. Cardinalidades, nos dois sentidos"] --> F["6. Entidades fracas e associativas"] --> G["7. Conferir com o texto<br>(não coube? volte ao 2)"]
+    end
+    subgraph L3 ["Levar ao banco"]
+        direction LR
+        H["8. Modelo lógico: tabelas e chaves"] --> I["9. Modelo físico: SQL"]
+    end
+    L1 --> L2 --> L3
 ```
 
 ### 1. Substantivos e verbos
